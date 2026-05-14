@@ -1,0 +1,30 @@
+{
+    "cursos":[
+        {
+            "id":1,
+            "nome":"Desenvolvimento de Sistemas",
+            "disciplinas":["WEB III","PAM II","BD"],
+            "Carga-horaria":1200
+        },
+        {
+            "id":2,
+            "nome":"Administração",
+            "disciplinas":["Ingles Instrumental","Economia e mercado", "Aplicativos Informatizados"],
+            "Carga-horaria":1200
+        },
+        {
+             "id":3,
+            "nome":"Jogos Digitais",
+            "disciplinas":["Ingles Instrumental","Animação 3D", "Game Design"],
+            "Carga-horaria":1200
+        },
+         {
+             "id":4,
+            "nome":"Técnico em Mecanica",
+            "disciplinas":["Desenho Técnico Mecanico","Processos de Fabricação I", "Metrologia","Tecnologia Mecanica",
+            "Estudos de Matemática e Física Aplicados à Mecanica",
+            "Elementos de Máquina", "Automação Industrial I","Projetos de Tecnologia","Segurança do Trabalho"],
+            "Carga-horaria":1500
+        }
+    ]
+}
